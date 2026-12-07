@@ -1,0 +1,16 @@
+# Every crawler is welcome. ChatGPT (OAI-SearchBot, ChatGPT-User) is a real lead source: never block it,
+# here or by user agent in staticwebapp.config.json.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
